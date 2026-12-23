@@ -1,0 +1,6459 @@
+[
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk1"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     13
+    ],
+    [
+     61.5,
+     13
+    ],
+    [
+     61.5,
+     30
+    ],
+    [
+     56,
+     46
+    ],
+    [
+     44,
+     58
+    ],
+    [
+     44,
+     70
+    ],
+    [
+     39.0,
+     70
+    ],
+    [
+     39.0,
+     88.0
+    ],
+    [
+     40.0,
+     91.0
+    ],
+    [
+     39.0,
+     94.0
+    ],
+    [
+     38.5,
+     96.0
+    ],
+    [
+     0,
+     96.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk1",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "Compressor Housing",
+   "name": "Comp core"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     42.0
+    ],
+    "x_dir": [
+     -0.8660254037844387,
+     0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk2"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    57.0,
+    0
+   ],
+   "major": [
+    63.21751558100179,
+    0
+   ],
+   "minor_radius": 6.217515581001789
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     42.45454545454545
+    ],
+    "x_dir": [
+     -0.4999999999999998,
+     0.8660254037844387,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk3"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    56.63636363636363,
+    0
+   ],
+   "major": [
+    65.87474700536967,
+    0
+   ],
+   "minor_radius": 9.238383369006034
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     42.90909090909091
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk4"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    56.27272727272727,
+    0
+   ],
+   "major": [
+    67.76350420666236,
+    0
+   ],
+   "minor_radius": 11.490776933935084
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     43.36363636363637
+    ],
+    "x_dir": [
+     0.5000000000000001,
+     0.8660254037844386,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk5"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    55.90909090909091,
+    0
+   ],
+   "major": [
+    69.27801688757481,
+    0
+   ],
+   "minor_radius": 13.368925978483905
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     43.81818181818182
+    ],
+    "x_dir": [
+     0.8660254037844387,
+     0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk6"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    55.54545454545455,
+    0
+   ],
+   "major": [
+    70.55939503724115,
+    0
+   ],
+   "minor_radius": 15.013940491786595
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     44.27272727272727
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk7"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    55.18181818181818,
+    0
+   ],
+   "major": [
+    71.677533879042,
+    0
+   ],
+   "minor_radius": 16.495715697223822
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     44.72727272727273
+    ],
+    "x_dir": [
+     0.8660254037844387,
+     -0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk8"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    54.81818181818182,
+    0
+   ],
+   "major": [
+    72.67312129263436,
+    0
+   ],
+   "minor_radius": 17.85493947445254
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     45.18181818181818
+    ],
+    "x_dir": [
+     0.5000000000000001,
+     -0.8660254037844386,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk9"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    54.45454545454545,
+    0
+   ],
+   "major": [
+    73.57231443811388,
+    0
+   ],
+   "minor_radius": 19.11776898356843
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     45.63636363636364
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     -1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk10"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    54.09090909090909,
+    0
+   ],
+   "major": [
+    74.39310892693224,
+    0
+   ],
+   "minor_radius": 20.302199836023146
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     46.09090909090909
+    ],
+    "x_dir": [
+     -0.4999999999999998,
+     -0.8660254037844387,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk11"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    53.72727272727273,
+    0
+   ],
+   "major": [
+    75.14851324817967,
+    0
+   ],
+   "minor_radius": 21.42124052090694
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     46.54545454545455
+    ],
+    "x_dir": [
+     -0.8660254037844387,
+     -0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk12"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    53.36363636363637,
+    0
+   ],
+   "major": [
+    75.84829274809715,
+    0
+   ],
+   "minor_radius": 22.484656384460777
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     47.0
+    ],
+    "x_dir": [
+     -1.0,
+     -1.2246467991473532e-16,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk13"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    53.0,
+    0
+   ],
+   "major": [
+    76.5,
+    0
+   ],
+   "minor_radius": 23.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk2"
+    },
+    {
+     "sketch": "Sk3"
+    },
+    {
+     "sketch": "Sk4"
+    },
+    {
+     "sketch": "Sk5"
+    },
+    {
+     "sketch": "Sk6"
+    },
+    {
+     "sketch": "Sk7"
+    },
+    {
+     "sketch": "Sk8"
+    },
+    {
+     "sketch": "Sk9"
+    },
+    {
+     "sketch": "Sk10"
+    },
+    {
+     "sketch": "Sk11"
+    },
+    {
+     "sketch": "Sk12"
+    },
+    {
+     "sketch": "Sk13"
+    }
+   ],
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Comp scroll"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -53.0,
+     -3.0,
+     47.0
+    ],
+    "x_dir": [
+     0.6431920864232734,
+     -0.0,
+     0.7657048647896111
+    ],
+    "y_dir": [
+     0.7657048647896111,
+     0.0,
+     -0.6431920864232734
+    ]
+   },
+   "name": "Sk14"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    23.3,
+    0
+   ],
+   "minor_radius": 23.3
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -59.744000000000014,
+     42.37600000000001,
+     49.72800000000001
+    ],
+    "x_dir": [
+     0.6135317027011257,
+     0.09699815370268412,
+     0.7836901224074015
+    ],
+    "y_dir": [
+     0.721948433691043,
+     0.3332041521735502,
+     -0.6064366843004761
+    ]
+   },
+   "name": "Sk15"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    24.64,
+    0
+   ],
+   "minor_radius": 24.64
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -77.672,
+     73.68799999999999,
+     57.784
+    ],
+    "x_dir": [
+     0.5404126456480006,
+     0.12764162336656323,
+     0.8316620638264539
+    ],
+    "y_dir": [
+     0.5554346598961577,
+     0.6883380947560209,
+     -0.4665651143127725
+    ]
+   },
+   "name": "Sk16"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    25.98,
+    0
+   ],
+   "minor_radius": 25.98
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -103.328,
+     93.912,
+     70.976
+    ],
+    "x_dir": [
+     0.5147085836601711,
+     0.07641710660465068,
+     0.8539528673906506
+    ],
+    "y_dir": [
+     0.3383423940088053,
+     0.8970788473064089,
+     -0.28420761096739644
+    ]
+   },
+   "name": "Sk17"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    27.32,
+    0
+   ],
+   "minor_radius": 27.32
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -133.25600000000003,
+     106.024,
+     89.11200000000001
+    ],
+    "x_dir": [
+     0.5585660271149548,
+     0.02589186800348195,
+     0.8290558512695665
+    ],
+    "y_dir": [
+     0.18242974125250278,
+     0.9712036813883906,
+     -0.15324098265210237
+    ]
+   },
+   "name": "Sk18"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    28.66,
+    0
+   ],
+   "minor_radius": 28.66
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -164.0,
+     113.0,
+     112.0
+    ],
+    "x_dir": [
+     0.6431920864232734,
+     -0.0,
+     0.7657048647896111
+    ],
+    "y_dir": [
+     0.10454638619753656,
+     0.9906350905473245,
+     -0.08781896440593073
+    ]
+   },
+   "name": "Sk19"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    30.0,
+    0
+   ],
+   "minor_radius": 30.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk14"
+    },
+    {
+     "sketch": "Sk15"
+    },
+    {
+     "sketch": "Sk16"
+    },
+    {
+     "sketch": "Sk17"
+    },
+    {
+     "sketch": "Sk18"
+    },
+    {
+     "sketch": "Sk19"
+    }
+   ],
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Comp outlet pipe"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 17,
+   "height": 34,
+   "base": [
+    -82,
+    -18,
+    45
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Actuator boss 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 17,
+   "height": 34,
+   "base": [
+    -3,
+    -80,
+    45
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Actuator boss 2"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 10,
+   "width": 18,
+   "height": 17,
+   "corner": [
+    -8,
+    -76,
+    45
+   ],
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Boss web"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 15,
+   "height": 38,
+   "base": [
+    -25,
+    60,
+    34
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Plug boss"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 14,
+   "height": 27,
+   "base": [
+    -70,
+    55,
+    48
+   ],
+   "axis": [
+    -0.8962214298964415,
+    -0.31367750046375453,
+    0.31367750046375453
+   ],
+   "operation": "join",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Boost nipple boss"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     42.0
+    ],
+    "x_dir": [
+     -0.8660254037844387,
+     0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk20"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    57.0,
+    0
+   ],
+   "major": [
+    59.21751558100179,
+    0
+   ],
+   "minor_radius": 2.2175155810017886
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     42.45454545454545
+    ],
+    "x_dir": [
+     -0.4999999999999998,
+     0.8660254037844387,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk21"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    56.63636363636363,
+    0
+   ],
+   "major": [
+    61.87474700536967,
+    0
+   ],
+   "minor_radius": 5.2383833690060335
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     42.90909090909091
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk22"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    56.27272727272727,
+    0
+   ],
+   "major": [
+    63.76350420666236,
+    0
+   ],
+   "minor_radius": 7.490776933935084
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     43.36363636363637
+    ],
+    "x_dir": [
+     0.5000000000000001,
+     0.8660254037844386,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk23"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    55.90909090909091,
+    0
+   ],
+   "major": [
+    65.27801688757481,
+    0
+   ],
+   "minor_radius": 9.368925978483905
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     43.81818181818182
+    ],
+    "x_dir": [
+     0.8660254037844387,
+     0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk24"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    55.54545454545455,
+    0
+   ],
+   "major": [
+    66.55939503724115,
+    0
+   ],
+   "minor_radius": 11.013940491786595
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     44.27272727272727
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk25"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    55.18181818181818,
+    0
+   ],
+   "major": [
+    67.677533879042,
+    0
+   ],
+   "minor_radius": 12.495715697223822
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     44.72727272727273
+    ],
+    "x_dir": [
+     0.8660254037844387,
+     -0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk26"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    54.81818181818182,
+    0
+   ],
+   "major": [
+    68.67312129263436,
+    0
+   ],
+   "minor_radius": 13.85493947445254
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     45.18181818181818
+    ],
+    "x_dir": [
+     0.5000000000000001,
+     -0.8660254037844386,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk27"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    54.45454545454545,
+    0
+   ],
+   "major": [
+    69.57231443811388,
+    0
+   ],
+   "minor_radius": 15.117768983568428
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     45.63636363636364
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     -1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk28"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    54.09090909090909,
+    0
+   ],
+   "major": [
+    70.39310892693224,
+    0
+   ],
+   "minor_radius": 16.302199836023146
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     46.09090909090909
+    ],
+    "x_dir": [
+     -0.4999999999999998,
+     -0.8660254037844387,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk29"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    53.72727272727273,
+    0
+   ],
+   "major": [
+    71.14851324817967,
+    0
+   ],
+   "minor_radius": 17.42124052090694
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     46.54545454545455
+    ],
+    "x_dir": [
+     -0.8660254037844387,
+     -0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk30"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    53.36363636363637,
+    0
+   ],
+   "major": [
+    71.84829274809715,
+    0
+   ],
+   "minor_radius": 18.484656384460777
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     47.0
+    ],
+    "x_dir": [
+     -1.0,
+     -1.2246467991473532e-16,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk31"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    53.0,
+    0
+   ],
+   "major": [
+    72.5,
+    0
+   ],
+   "minor_radius": 19.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk20"
+    },
+    {
+     "sketch": "Sk21"
+    },
+    {
+     "sketch": "Sk22"
+    },
+    {
+     "sketch": "Sk23"
+    },
+    {
+     "sketch": "Sk24"
+    },
+    {
+     "sketch": "Sk25"
+    },
+    {
+     "sketch": "Sk26"
+    },
+    {
+     "sketch": "Sk27"
+    },
+    {
+     "sketch": "Sk28"
+    },
+    {
+     "sketch": "Sk29"
+    },
+    {
+     "sketch": "Sk30"
+    },
+    {
+     "sketch": "Sk31"
+    }
+   ],
+   "operation": "cut",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Comp scroll passage"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -53.0,
+     -3.0,
+     47.0
+    ],
+    "x_dir": [
+     0.6431920864232734,
+     -0.0,
+     0.7657048647896111
+    ],
+    "y_dir": [
+     0.7657048647896111,
+     0.0,
+     -0.6431920864232734
+    ]
+   },
+   "name": "Sk32"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    19.3,
+    0
+   ],
+   "minor_radius": 19.3
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -59.744000000000014,
+     42.37600000000001,
+     49.72800000000001
+    ],
+    "x_dir": [
+     0.6135317027011257,
+     0.09699815370268412,
+     0.7836901224074015
+    ],
+    "y_dir": [
+     0.721948433691043,
+     0.3332041521735502,
+     -0.6064366843004761
+    ]
+   },
+   "name": "Sk33"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    20.64,
+    0
+   ],
+   "minor_radius": 20.64
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -77.672,
+     73.68799999999999,
+     57.784
+    ],
+    "x_dir": [
+     0.5404126456480006,
+     0.12764162336656323,
+     0.8316620638264539
+    ],
+    "y_dir": [
+     0.5554346598961577,
+     0.6883380947560209,
+     -0.4665651143127725
+    ]
+   },
+   "name": "Sk34"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    21.98,
+    0
+   ],
+   "minor_radius": 21.98
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -103.328,
+     93.912,
+     70.976
+    ],
+    "x_dir": [
+     0.5147085836601711,
+     0.07641710660465068,
+     0.8539528673906506
+    ],
+    "y_dir": [
+     0.3383423940088053,
+     0.8970788473064089,
+     -0.28420761096739644
+    ]
+   },
+   "name": "Sk35"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    23.32,
+    0
+   ],
+   "minor_radius": 23.32
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -133.25600000000003,
+     106.024,
+     89.11200000000001
+    ],
+    "x_dir": [
+     0.5585660271149548,
+     0.02589186800348195,
+     0.8290558512695665
+    ],
+    "y_dir": [
+     0.18242974125250278,
+     0.9712036813883906,
+     -0.15324098265210237
+    ]
+   },
+   "name": "Sk36"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    24.66,
+    0
+   ],
+   "minor_radius": 24.66
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -164.75853410806337,
+     113.13653613945141,
+     112.63716865077325
+    ],
+    "x_dir": [
+     0.6431920864232734,
+     -0.0,
+     0.7657048647896111
+    ],
+    "y_dir": [
+     0.10454638619753656,
+     0.9906350905473245,
+     -0.08781896440593073
+    ]
+   },
+   "name": "Sk37"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    26.0,
+    0
+   ],
+   "minor_radius": 26.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk32"
+    },
+    {
+     "sketch": "Sk33"
+    },
+    {
+     "sketch": "Sk34"
+    },
+    {
+     "sketch": "Sk35"
+    },
+    {
+     "sketch": "Sk36"
+    },
+    {
+     "sketch": "Sk37"
+    }
+   ],
+   "operation": "cut",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Comp outlet passage"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk38"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     16.9
+    ],
+    [
+     32.9,
+     16.9
+    ],
+    [
+     32.9,
+     22.5
+    ],
+    [
+     30.299999999999997,
+     24.4
+    ],
+    [
+     28.9,
+     27.5
+    ],
+    [
+     28.3,
+     32
+    ],
+    [
+     28.0,
+     37
+    ],
+    [
+     28.0,
+     60
+    ],
+    [
+     31,
+     74
+    ],
+    [
+     35.5,
+     90
+    ],
+    [
+     37.0,
+     97.0
+    ],
+    [
+     0,
+     97.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk38",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "cut",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Comp wheel shroud and bellmouth"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk39"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     32.8,
+     16.9
+    ],
+    [
+     56.5,
+     16.9
+    ],
+    [
+     56.5,
+     42
+    ],
+    [
+     53,
+     42
+    ],
+    [
+     53,
+     22
+    ],
+    [
+     32.8,
+     22
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk39",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "cut",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Diffuser"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk40"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     12
+    ],
+    [
+     57.7,
+     12
+    ],
+    [
+     57.7,
+     17
+    ],
+    [
+     0,
+     17
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk40",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "cut",
+   "targets": [
+    "Compressor Housing"
+   ],
+   "name": "Backplate pocket"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk41"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     17
+    ],
+    [
+     57.4,
+     17
+    ],
+    [
+     57.4,
+     13.2
+    ],
+    [
+     38,
+     11.5
+    ],
+    [
+     30,
+     10
+    ],
+    [
+     30,
+     -11
+    ],
+    [
+     38,
+     -14
+    ],
+    [
+     42.5,
+     -16.2
+    ],
+    [
+     46.0,
+     -17.5
+    ],
+    [
+     46.0,
+     -21.0
+    ],
+    [
+     36,
+     -21.0
+    ],
+    [
+     36,
+     -31
+    ],
+    [
+     0,
+     -31
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk41",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "Center Housing",
+   "name": "CHRA body"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 52,
+   "width": 59,
+   "height": 21.0,
+   "corner": [
+    -26,
+    -31,
+    -10.5
+   ],
+   "operation": "join",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water port block"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 24,
+   "height": 14,
+   "base": [
+    0,
+    20,
+    0
+   ],
+   "axis": "Y",
+   "operation": "join",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Oil inlet boss"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 52,
+   "width": 19,
+   "height": 21.0,
+   "corner": [
+    -26,
+    -44,
+    -10.5
+   ],
+   "operation": "join",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Oil drain pad"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 16,
+   "height": 25,
+   "base": [
+    0,
+    -45,
+    0
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Oil drain bore"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 5,
+   "height": 13,
+   "base": [
+    -19.5,
+    -45,
+    0
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Drain M6 -1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 5,
+   "height": 13,
+   "base": [
+    19.5,
+    -45,
+    0
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Drain M6 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 12.5,
+   "height": 13,
+   "base": [
+    -27,
+    16,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water port -1 16"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 12.5,
+   "height": 13,
+   "base": [
+    -27,
+    -15,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water port -1 -15"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 23,
+   "height": 6,
+   "base": [
+    -32,
+    16,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water banjo seat -1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 12.5,
+   "height": 13,
+   "base": [
+    27,
+    16,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water port 1 16"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 12.5,
+   "height": 13,
+   "base": [
+    27,
+    -15,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water port 1 -15"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 23,
+   "height": 6,
+   "base": [
+    32,
+    16,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Water banjo seat 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 10.8,
+   "height": 15,
+   "base": [
+    0,
+    35,
+    0
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Oil inlet port"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8.4,
+   "height": 50,
+   "base": [
+    0,
+    0,
+    -32
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Center Housing"
+   ],
+   "name": "Shaft bore"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk42"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     -21.0
+    ],
+    [
+     46.0,
+     -21.0
+    ],
+    [
+     46.0,
+     -24.5
+    ],
+    [
+     42,
+     -26
+    ],
+    [
+     42,
+     -30
+    ],
+    [
+     45,
+     -32
+    ],
+    [
+     45,
+     -78
+    ],
+    [
+     34,
+     -86
+    ],
+    [
+     0,
+     -86
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk42",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "Turbine Housing",
+   "name": "Turb core"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     -1.0,
+     1.2246467991473532e-16,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk43"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    49.5,
+    0
+   ],
+   "major": [
+    71.0,
+    0
+   ],
+   "minor_radius": 26
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk44"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    48.5,
+    0
+   ],
+   "major": [
+    69.0,
+    0
+   ],
+   "minor_radius": 25.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk45"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    47.25,
+    0
+   ],
+   "major": [
+    66.5,
+    0
+   ],
+   "minor_radius": 26
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     0.7071067811865476,
+     0.7071067811865476,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk46"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    45.75,
+    0
+   ],
+   "major": [
+    63.5,
+    0
+   ],
+   "minor_radius": 25.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk47"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    44.25,
+    0
+   ],
+   "major": [
+    60.5,
+    0
+   ],
+   "minor_radius": 25
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     0.7071067811865476,
+     -0.7071067811865476,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk48"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    42.5,
+    0
+   ],
+   "major": [
+    57.0,
+    0
+   ],
+   "minor_radius": 23
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     -1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk49"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    40.5,
+    0
+   ],
+   "major": [
+    53.0,
+    0
+   ],
+   "minor_radius": 19
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     -0.8660254037844387,
+     -0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk50"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    38.0,
+    0
+   ],
+   "major": [
+    48.0,
+    0
+   ],
+   "minor_radius": 15
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk43"
+    },
+    {
+     "sketch": "Sk44"
+    },
+    {
+     "sketch": "Sk45"
+    },
+    {
+     "sketch": "Sk46"
+    },
+    {
+     "sketch": "Sk47"
+    },
+    {
+     "sketch": "Sk48"
+    },
+    {
+     "sketch": "Sk49"
+    },
+    {
+     "sketch": "Sk50"
+    }
+   ],
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Turb scroll"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -42.0,
+     -82.0,
+     -52.0
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk51"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    23.5,
+    0
+   ],
+   "minor_radius": 29
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -43.0,
+     -55,
+     -53.0
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk52"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    23,
+    0
+   ],
+   "minor_radius": 27.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -47,
+     -28,
+     -55
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk53"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    22,
+    0
+   ],
+   "minor_radius": 26
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -49.5,
+     0.0,
+     -56
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk54"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    21.5,
+    0
+   ],
+   "minor_radius": 26
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk51"
+    },
+    {
+     "sketch": "Sk52"
+    },
+    {
+     "sketch": "Sk53"
+    },
+    {
+     "sketch": "Sk54"
+    }
+   ],
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Turb inlet runner"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -42.0,
+     -84.0,
+     -52.0
+    ],
+    "x_dir": [
+     0,
+     0,
+     1
+    ],
+    "y_dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "Sk55"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -37.7,
+     -31.0
+    ],
+    [
+     37.7,
+     -31.0
+    ],
+    [
+     45.7,
+     -23.0
+    ],
+    [
+     45.7,
+     23.0
+    ],
+    [
+     37.7,
+     31.0
+    ],
+    [
+     -37.7,
+     31.0
+    ],
+    [
+     -45.7,
+     23.0
+    ],
+    [
+     -45.7,
+     -23.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk55",
+   "distance": 12.0,
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "T25 flange"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -111.0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Sk56"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -59.7,
+     4.8
+    ],
+    [
+     -2.2,
+     28
+    ],
+    [
+     19.8,
+     26
+    ],
+    [
+     33.9,
+     12
+    ],
+    [
+     36.6,
+     -6.6
+    ],
+    [
+     30.4,
+     -21.3
+    ],
+    [
+     -4.1,
+     -44.3
+    ],
+    [
+     -49.4,
+     -52.4
+    ],
+    [
+     -63,
+     -41.7
+    ],
+    [
+     -65.9,
+     -7.3
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk56",
+   "distance": 36,
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet body"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 18,
+   "height": 33,
+   "base": [
+    34.7,
+    22.2,
+    -111.0
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud boss 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 18,
+   "height": 33,
+   "base": [
+    -19.6,
+    26.3,
+    -111.0
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud boss 2"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 18,
+   "height": 33,
+   "base": [
+    -55.9,
+    11.1,
+    -111.0
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud boss 3"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 18,
+   "height": 33,
+   "base": [
+    25.8,
+    -32.9,
+    -111.0
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud boss 4"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 18,
+   "height": 33,
+   "base": [
+    -39.1,
+    -53.3,
+    -111.0
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud boss 5"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     -1.0,
+     1.2246467991473532e-16,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk57"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    49.5,
+    0
+   ],
+   "major": [
+    66.5,
+    0
+   ],
+   "minor_radius": 21.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk58"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    48.5,
+    0
+   ],
+   "major": [
+    64.5,
+    0
+   ],
+   "minor_radius": 21.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk59"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    47.25,
+    0
+   ],
+   "major": [
+    62.0,
+    0
+   ],
+   "minor_radius": 21.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     0.7071067811865476,
+     0.7071067811865476,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk60"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    45.75,
+    0
+   ],
+   "major": [
+    59.0,
+    0
+   ],
+   "minor_radius": 21.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk61"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    44.25,
+    0
+   ],
+   "major": [
+    56.0,
+    0
+   ],
+   "minor_radius": 20.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     0.7071067811865476,
+     -0.7071067811865476,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk62"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    42.5,
+    0
+   ],
+   "major": [
+    52.5,
+    0
+   ],
+   "minor_radius": 18.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     6.123233995736766e-17,
+     -1.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk63"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    40.5,
+    0
+   ],
+   "major": [
+    48.5,
+    0
+   ],
+   "minor_radius": 14.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -56
+    ],
+    "x_dir": [
+     -0.8660254037844387,
+     -0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk64"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    38.0,
+    0
+   ],
+   "major": [
+    43.5,
+    0
+   ],
+   "minor_radius": 10.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk57"
+    },
+    {
+     "sketch": "Sk58"
+    },
+    {
+     "sketch": "Sk59"
+    },
+    {
+     "sketch": "Sk60"
+    },
+    {
+     "sketch": "Sk61"
+    },
+    {
+     "sketch": "Sk62"
+    },
+    {
+     "sketch": "Sk63"
+    },
+    {
+     "sketch": "Sk64"
+    }
+   ],
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Turb scroll passage"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -42.0,
+     -75.0,
+     -52.0
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk65"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    19.0,
+    0
+   ],
+   "minor_radius": 24.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -43.0,
+     -55,
+     -53.0
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk66"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    18.5,
+    0
+   ],
+   "minor_radius": 23.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -47,
+     -28,
+     -55
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk67"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    17.5,
+    0
+   ],
+   "minor_radius": 21.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -49.5,
+     0.0,
+     -56
+    ],
+    "x_dir": [
+     -1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk68"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    17.0,
+    0
+   ],
+   "minor_radius": 21.5
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk65"
+    },
+    {
+     "sketch": "Sk66"
+    },
+    {
+     "sketch": "Sk67"
+    },
+    {
+     "sketch": "Sk68"
+    }
+   ],
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Turb inlet passage"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -42.0,
+     -85.0,
+     -52.0
+    ],
+    "x_dir": [
+     0,
+     0,
+     1
+    ],
+    "y_dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "Sk69"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15.649999999999999,
+     -19.0
+    ],
+    [
+     15.649999999999999,
+     -19.0
+    ],
+    [
+     24.65,
+     -10.0
+    ],
+    [
+     24.65,
+     10.0
+    ],
+    [
+     15.649999999999999,
+     19.0
+    ],
+    [
+     -15.649999999999999,
+     19.0
+    ],
+    [
+     -24.65,
+     10.0
+    ],
+    [
+     -24.65,
+     -10.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk69",
+   "distance": 14,
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "T25 port"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 9,
+   "height": 14.0,
+   "base": [
+    -62.0,
+    -85.0,
+    -88.5
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "T25 bolt hole -1 -1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 9,
+   "height": 14.0,
+   "base": [
+    -62.0,
+    -85.0,
+    -15.5
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "T25 bolt hole -1 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 9,
+   "height": 14.0,
+   "base": [
+    -22.0,
+    -85.0,
+    -88.5
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "T25 bolt hole 1 -1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 9,
+   "height": 14.0,
+   "base": [
+    -22.0,
+    -85.0,
+    -15.5
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "T25 bolt hole 1 1"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -112.0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Sk70"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -49.6,
+     4.7
+    ],
+    [
+     -0.7,
+     22.4
+    ],
+    [
+     17,
+     19.8
+    ],
+    [
+     28.6,
+     7.6
+    ],
+    [
+     30.5,
+     -6.1
+    ],
+    [
+     26.2,
+     -15.9
+    ],
+    [
+     -5.8,
+     -39
+    ],
+    [
+     -52.4,
+     -43.3
+    ],
+    [
+     -57.9,
+     -39.2
+    ],
+    [
+     -60.8,
+     -7.3
+    ],
+    [
+     -56.7,
+     0.7
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk70",
+   "distance": 23,
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet cavity"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk71"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     -20.9
+    ],
+    [
+     36.3,
+     -20.9
+    ],
+    [
+     36.3,
+     -31.3
+    ],
+    [
+     28.4,
+     -31.3
+    ],
+    [
+     28.4,
+     -44
+    ],
+    [
+     26.55,
+     -48
+    ],
+    [
+     24.95,
+     -53
+    ],
+    [
+     24.95,
+     -66
+    ],
+    [
+     27.5,
+     -90
+    ],
+    [
+     0,
+     -90
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk71",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Turb bore"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk72"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     28.299999999999997,
+     -34
+    ],
+    [
+     41,
+     -34
+    ],
+    [
+     41,
+     -44
+    ],
+    [
+     28.299999999999997,
+     -44
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk72",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Turb nozzle"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 29,
+   "height": 32,
+   "base": [
+    -38.3,
+    -16.8,
+    -90
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Wastegate port"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 13,
+   "base": [
+    34.7,
+    22.2,
+    -112.0
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud hole 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 13,
+   "base": [
+    -19.6,
+    26.3,
+    -112.0
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud hole 2"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 13,
+   "base": [
+    -55.9,
+    11.1,
+    -112.0
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud hole 3"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 13,
+   "base": [
+    25.8,
+    -32.9,
+    -112.0
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud hole 4"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 13,
+   "base": [
+    -39.1,
+    -53.3,
+    -112.0
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Outlet stud hole 5"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8.3,
+   "height": 40,
+   "base": [
+    -38.3,
+    -16.8,
+    -99
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "Turbine Housing"
+   ],
+   "name": "Wastegate shaft bore"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 31,
+   "base": [
+    34.7,
+    22.2,
+    -135.0
+   ],
+   "axis": "Z",
+   "operation": "new",
+   "body_name": "Outlet Stud 1",
+   "name": "Outlet stud 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 31,
+   "base": [
+    -19.6,
+    26.3,
+    -135.0
+   ],
+   "axis": "Z",
+   "operation": "new",
+   "body_name": "Outlet Stud 2",
+   "name": "Outlet stud 2"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 31,
+   "base": [
+    -55.9,
+    11.1,
+    -135.0
+   ],
+   "axis": "Z",
+   "operation": "new",
+   "body_name": "Outlet Stud 3",
+   "name": "Outlet stud 3"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 31,
+   "base": [
+    25.8,
+    -32.9,
+    -135.0
+   ],
+   "axis": "Z",
+   "operation": "new",
+   "body_name": "Outlet Stud 4",
+   "name": "Outlet stud 4"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 31,
+   "base": [
+    -39.1,
+    -53.3,
+    -135.0
+   ],
+   "axis": "Z",
+   "operation": "new",
+   "body_name": "Outlet Stud 5",
+   "name": "Outlet stud 5"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk73"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     4,
+     18
+    ],
+    [
+     32.5,
+     18
+    ],
+    [
+     32.5,
+     18.8
+    ],
+    [
+     21,
+     21.5
+    ],
+    [
+     13,
+     29
+    ],
+    [
+     9,
+     39
+    ],
+    [
+     8,
+     47
+    ],
+    [
+     4,
+     47
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk73",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "Compressor Wheel",
+   "name": "Comp hub"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk74"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     32.5,
+     18.4
+    ],
+    [
+     32.5,
+     22.1
+    ],
+    [
+     29.9,
+     24
+    ],
+    [
+     28.5,
+     27.2
+    ],
+    [
+     27.95,
+     32
+    ],
+    [
+     27.65,
+     37
+    ],
+    [
+     27.65,
+     46
+    ],
+    [
+     7,
+     46
+    ],
+    [
+     7,
+     39
+    ],
+    [
+     12,
+     27
+    ],
+    [
+     20,
+     20
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk74",
+   "distance": 0.9,
+   "direction": "symmetric",
+   "operation": "join",
+   "targets": [
+    "Compressor Wheel"
+   ],
+   "name": "Full blade"
+  }
+ },
+ {
+  "command": "solid.pattern.circular",
+  "params": {
+   "features": [
+    "Full blade"
+   ],
+   "axis": "Z",
+   "count": 6,
+   "name": "Full blades"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0.8660254037844387,
+     0.49999999999999994,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk75"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     32.5,
+     18.4
+    ],
+    [
+     32.5,
+     22.1
+    ],
+    [
+     29.9,
+     24
+    ],
+    [
+     28.5,
+     27.2
+    ],
+    [
+     27.95,
+     32
+    ],
+    [
+     27.65,
+     37
+    ],
+    [
+     8.5,
+     37
+    ],
+    [
+     12,
+     27
+    ],
+    [
+     20,
+     20
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk75",
+   "distance": 0.9,
+   "direction": "symmetric",
+   "operation": "join",
+   "targets": [
+    "Compressor Wheel"
+   ],
+   "name": "Splitter blade"
+  }
+ },
+ {
+  "command": "solid.pattern.circular",
+  "params": {
+   "features": [
+    "Splitter blade"
+   ],
+   "axis": "Z",
+   "count": 6,
+   "name": "Splitter blades"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk76"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     55
+    ],
+    [
+     4,
+     55
+    ],
+    [
+     4,
+     -32.5
+    ],
+    [
+     28.0,
+     -32.5
+    ],
+    [
+     28.0,
+     -33.8
+    ],
+    [
+     17,
+     -39
+    ],
+    [
+     10.5,
+     -49
+    ],
+    [
+     8.5,
+     -62
+    ],
+    [
+     8.5,
+     -69
+    ],
+    [
+     0,
+     -69
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk76",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "Turbine Wheel and Shaft",
+   "name": "Turb hub"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk77"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     28.0,
+     -33
+    ],
+    [
+     28.0,
+     -43.6
+    ],
+    [
+     26.150000000000002,
+     -47.8
+    ],
+    [
+     24.55,
+     -53
+    ],
+    [
+     24.55,
+     -65
+    ],
+    [
+     8,
+     -65
+    ],
+    [
+     8,
+     -57
+    ],
+    [
+     16,
+     -37.5
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk77",
+   "distance": 1.4,
+   "direction": "symmetric",
+   "operation": "join",
+   "targets": [
+    "Turbine Wheel and Shaft"
+   ],
+   "name": "Turb blade"
+  }
+ },
+ {
+  "command": "solid.pattern.circular",
+  "params": {
+   "features": [
+    "Turb blade"
+   ],
+   "axis": "Z",
+   "count": 12,
+   "name": "Turb blades"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 35,
+   "height": 4,
+   "base": [
+    -38.3,
+    -16.8,
+    -93
+   ],
+   "axis": "Z",
+   "operation": "new",
+   "body_name": "Wastegate Linkage",
+   "name": "Flapper"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 11,
+   "height": 11,
+   "base": [
+    -38.3,
+    -16.8,
+    -103
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Flapper arm"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 49.7,
+   "base": [
+    -38.3,
+    -16.8,
+    -99
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Wastegate shaft"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -88,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk78"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -8.8,
+     -106
+    ],
+    [
+     -8.8,
+     -92
+    ],
+    [
+     -52,
+     -86
+    ],
+    [
+     -57,
+     -92
+    ],
+    [
+     -54,
+     -102
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk78",
+   "distance": 4,
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Lever"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -92,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk79"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -42,
+     -96
+    ],
+    [
+     -46,
+     -84
+    ],
+    [
+     -71,
+     -44
+    ],
+    [
+     -72,
+     14
+    ],
+    [
+     -73,
+     62
+    ],
+    [
+     -87,
+     62
+    ],
+    [
+     -84,
+     14
+    ],
+    [
+     -83,
+     -48
+    ],
+    [
+     -55,
+     -93
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk79",
+   "distance": 4.2,
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Rod bar"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 10,
+   "height": 49.0,
+   "base": [
+    -45.0,
+    -80.0,
+    56
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Clevis pin"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 12,
+   "height": 14,
+   "base": [
+    -48.0,
+    -80.0,
+    50
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Clevis"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 6,
+   "height": 21,
+   "base": [
+    -48.0,
+    -80.0,
+    60
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Wastegate Linkage"
+   ],
+   "name": "Actuator rod"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -48.0,
+     -80.0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk80"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     3.4,
+     82
+    ],
+    [
+     33,
+     82
+    ],
+    [
+     35,
+     84
+    ],
+    [
+     35,
+     102
+    ],
+    [
+     38,
+     102
+    ],
+    [
+     38,
+     105.5
+    ],
+    [
+     34,
+     105.5
+    ],
+    [
+     34,
+     120
+    ],
+    [
+     28,
+     127
+    ],
+    [
+     0,
+     127
+    ],
+    [
+     0,
+     112
+    ],
+    [
+     3.4,
+     112
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk80",
+   "axis": {
+    "origin": [
+     -48.0,
+     -80.0,
+     0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "Wastegate Actuator",
+   "name": "Actuator can"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 8,
+   "height": 14,
+   "base": [
+    -60,
+    -50,
+    114
+   ],
+   "axis": [
+    -0.33035042472810605,
+    0.9438583563660174,
+    0.0
+   ],
+   "operation": "join",
+   "targets": [
+    "Wastegate Actuator"
+   ],
+   "name": "Actuator nipple"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     79
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Sk81"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -92,
+     -14
+    ],
+    [
+     -82,
+     -7
+    ],
+    [
+     -72,
+     -12
+    ],
+    [
+     -46,
+     -44
+    ],
+    [
+     -5,
+     -70
+    ],
+    [
+     7,
+     -74
+    ],
+    [
+     7,
+     -86
+    ],
+    [
+     -8,
+     -91
+    ],
+    [
+     -26,
+     -102
+    ],
+    [
+     -68,
+     -102
+    ],
+    [
+     -88,
+     -80
+    ],
+    [
+     -92,
+     -40
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Sk81",
+   "distance": 3,
+   "operation": "new",
+   "body_name": "Actuator Bracket",
+   "name": "Bracket plate"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 13,
+   "height": 6,
+   "base": [
+    -82,
+    -18,
+    82
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Actuator Bracket"
+   ],
+   "name": "Bracket bolt 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 13,
+   "height": 6,
+   "base": [
+    -3,
+    -80,
+    82
+   ],
+   "axis": "Z",
+   "operation": "join",
+   "targets": [
+    "Actuator Bracket"
+   ],
+   "name": "Bracket bolt 2"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 9,
+   "height": 5,
+   "base": [
+    -48.0,
+    -80.0,
+    78
+   ],
+   "axis": "Z",
+   "operation": "cut",
+   "targets": [
+    "Actuator Bracket"
+   ],
+   "name": "Rod hole"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -97.78286432678968,
+     45.27599748562361,
+     57.72400251437639
+    ],
+    "x_dir": [
+     0.29606713001672025,
+     0.103623495505852,
+     0.9495295812679093
+    ],
+    "y_dir": [
+     -0.3303504247281061,
+     0.9438583563660174,
+     9.71445146547012e-17
+    ]
+   },
+   "name": "Sk82"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -106.62918586313442,
+     38.55529009659166,
+     65.4868162801994
+    ],
+    "x_dir": [
+     0.5363047425654889,
+     0.5512869647768107,
+     0.639108680561402
+    ],
+    "y_dir": [
+     -0.8044454091479782,
+     0.5630282537285618,
+     0.1893852401960301
+    ]
+   },
+   "name": "Sk83"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -105.64178293813201,
+     28.859624062419986,
+     76.91467927671019
+    ],
+    "x_dir": [
+     0.14067403282929253,
+     0.7663266291956663,
+     0.6268606813903316
+    ],
+    "y_dir": [
+     -0.9496719824790043,
+     -0.07454544038187702,
+     0.3042467797901396
+    ]
+   },
+   "name": "Sk84"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -97.89406503060142,
+     16.36164730953896,
+     89.74376032542716
+    ],
+    "x_dir": [
+     -0.008616902979654797,
+     0.6748005600343164,
+     0.7379498310592749
+    ],
+    "y_dir": [
+     -0.8811897836394491,
+     -0.3539673239959768,
+     0.313387457873777
+    ]
+   },
+   "name": "Sk85"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -86.45944161936166,
+     1.2340077643790064,
+     101.71022824786881
+    ],
+    "x_dir": [
+     0.020368238449310634,
+     0.5601239892679868,
+     0.8281583492961887
+    ],
+    "y_dir": [
+     -0.8478464892506542,
+     -0.42930529211452645,
+     0.3112126231819677
+    ]
+   },
+   "name": "Sk86"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -74.41132218323165,
+     -16.350646646629503,
+     110.55025186555363
+    ],
+    "x_dir": [
+     0.13915588460699155,
+     0.39920628958211624,
+     0.906239470635287
+    ],
+    "y_dir": [
+     -0.8573363110145029,
+     -0.4094254019804656,
+     0.3120020673476021
+    ]
+   },
+   "name": "Sk87"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -64.82311620103034,
+     -36.21966799705614,
+     114.0
+    ],
+    "x_dir": [
+     0.2960671300167203,
+     0.10362349550585204,
+     0.9495295812679093
+    ],
+    "y_dir": [
+     -0.8962214298964417,
+     -0.31367750046375437,
+     0.3136775004637548
+    ]
+   },
+   "name": "Sk88"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    0,
+    0
+   ],
+   "major": [
+    6.0,
+    0
+   ],
+   "minor_radius": 6.0
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.loft",
+  "params": {
+   "sections": [
+    {
+     "sketch": "Sk82"
+    },
+    {
+     "sketch": "Sk83"
+    },
+    {
+     "sketch": "Sk84"
+    },
+    {
+     "sketch": "Sk85"
+    },
+    {
+     "sketch": "Sk86"
+    },
+    {
+     "sketch": "Sk87"
+    },
+    {
+     "sketch": "Sk88"
+    }
+   ],
+   "operation": "new",
+   "body_name": "Boost Hose",
+   "name": "Boost hose"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Sk89"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     10.4,
+     -44
+    ],
+    [
+     10.4,
+     -50
+    ],
+    [
+     8.5,
+     -50
+    ],
+    [
+     8.5,
+     -106
+    ],
+    [
+     9.3,
+     -108
+    ],
+    [
+     8.5,
+     -110
+    ],
+    [
+     8.5,
+     -114
+    ],
+    [
+     6.8,
+     -114
+    ],
+    [
+     6.8,
+     -44
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk89",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "operation": "new",
+   "body_name": "Oil Outlet Pipe",
+   "name": "Oil outlet pipe"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 52,
+   "width": 6,
+   "height": 21.0,
+   "corner": [
+    -26,
+    -50,
+    -10.5
+   ],
+   "operation": "join",
+   "targets": [
+    "Oil Outlet Pipe"
+   ],
+   "name": "Oil outlet flange"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 13.6,
+   "height": 9,
+   "base": [
+    0,
+    -52,
+    0
+   ],
+   "axis": "Y",
+   "operation": "cut",
+   "targets": [
+    "Oil Outlet Pipe"
+   ],
+   "name": "Oil outlet bore"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 10,
+   "height": 4,
+   "base": [
+    -19.5,
+    -54,
+    0
+   ],
+   "axis": "Y",
+   "operation": "join",
+   "targets": [
+    "Oil Outlet Pipe"
+   ],
+   "name": "Oil outlet bolt -1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 10,
+   "height": 4,
+   "base": [
+    19.5,
+    -54,
+    0
+   ],
+   "axis": "Y",
+   "operation": "join",
+   "targets": [
+    "Oil Outlet Pipe"
+   ],
+   "name": "Oil outlet bolt 1"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 20,
+   "height": 13,
+   "base": [
+    0,
+    34,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Oil Inlet Banjo",
+   "name": "Oil banjo eye"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 17,
+   "height": 7,
+   "base": [
+    0,
+    47,
+    0
+   ],
+   "axis": "Y",
+   "operation": "join",
+   "targets": [
+    "Oil Inlet Banjo"
+   ],
+   "name": "Oil banjo bolt"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 11,
+   "height": 30,
+   "base": [
+    0,
+    40.5,
+    0
+   ],
+   "axis": [
+    -0.9805806756909201,
+    0.0,
+    0.19611613513818402
+   ],
+   "operation": "join",
+   "targets": [
+    "Oil Inlet Banjo"
+   ],
+   "name": "Oil banjo -4AN"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 21,
+   "height": 14,
+   "base": [
+    26,
+    16,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "operation": "new",
+   "body_name": "Water Banjo +X",
+   "name": "Water Banjo +X eye"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 20,
+   "height": 8,
+   "base": [
+    40,
+    16,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "Water Banjo +X"
+   ],
+   "name": "Water Banjo +X bolt"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 21,
+   "height": 14,
+   "base": [
+    -26,
+    16,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "new",
+   "body_name": "Water Banjo -X",
+   "name": "Water Banjo -X eye"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 20,
+   "height": 8,
+   "base": [
+    -40,
+    16,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "Water Banjo -X"
+   ],
+   "name": "Water Banjo -X bolt"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -21.0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Sk90"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     43.0,
+     6.391910702798607
+    ],
+    [
+     49.2,
+     6.391910702798607
+    ],
+    [
+     49.2,
+     -6.391910702798607
+    ],
+    [
+     43.0,
+     -6.391910702798607
+    ],
+    [
+     43.0,
+     -4.891910702798607
+    ],
+    [
+     46.3,
+     -3.69080892972014
+    ],
+    [
+     46.3,
+     3.69080892972014
+    ],
+    [
+     43.0,
+     4.891910702798607
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "sketch": "Sk90",
+   "axis": {
+    "origin": [
+     0,
+     0,
+     -21.0
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "operation": "new",
+   "body_name": "V-band Clamp CHRA-Turbine",
+   "name": "Clamp band"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 10,
+   "width": 26.200000000000003,
+   "height": 14.783821405597216,
+   "corner": [
+    -5,
+    37.0,
+    -28.391910702798608
+   ],
+   "operation": "cut",
+   "targets": [
+    "V-band Clamp CHRA-Turbine"
+   ],
+   "name": "Clamp split"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 8.5,
+   "width": 13.400000000000006,
+   "height": 10.783821405597216,
+   "corner": [
+    4.5,
+    46.8,
+    -26.391910702798608
+   ],
+   "operation": "join",
+   "targets": [
+    "V-band Clamp CHRA-Turbine"
+   ],
+   "name": "Clamp lug 1"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "length": 8.5,
+   "width": 13.400000000000006,
+   "height": 10.783821405597216,
+   "corner": [
+    -13,
+    46.8,
+    -26.391910702798608
+   ],
+   "operation": "join",
+   "targets": [
+    "V-band Clamp CHRA-Turbine"
+   ],
+   "name": "Clamp lug 2"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 6.35,
+   "height": 48,
+   "base": [
+    -16,
+    55.2,
+    -21.0
+   ],
+   "axis": "X",
+   "operation": "join",
+   "targets": [
+    "V-band Clamp CHRA-Turbine"
+   ],
+   "name": "Clamp T-bolt"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "diameter": 11,
+   "height": 8.5,
+   "base": [
+    12.5,
+    55.2,
+    -21.0
+   ],
+   "axis": "X",
+   "operation": "join",
+   "targets": [
+    "V-band Clamp CHRA-Turbine"
+   ],
+   "name": "Clamp nut"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Compressor Housing",
+    "Compressor Wheel"
+   ],
+   "color": "#c3c7cb"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Center Housing"
+   ],
+   "color": "#4b4f55"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Turbine Housing"
+   ],
+   "color": "#7a6a5c"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Turbine Wheel and Shaft"
+   ],
+   "color": "#5a5550"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Boost Hose"
+   ],
+   "color": "#1c1c1e"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Oil Inlet Banjo"
+   ],
+   "color": "#c9a24a"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "V-band Clamp CHRA-Turbine",
+    "Wastegate Actuator",
+    "Oil Outlet Pipe",
+    "Water Banjo +X",
+    "Water Banjo -X"
+   ],
+   "color": "#d9d9d9"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Actuator Bracket"
+   ],
+   "color": "#9fb4c8"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Wastegate Linkage",
+    "Outlet Stud 1",
+    "Outlet Stud 2",
+    "Outlet Stud 3",
+    "Outlet Stud 4",
+    "Outlet Stud 5"
+   ],
+   "color": "#8f959c"
+  }
+ }
+]
