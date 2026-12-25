@@ -1,10 +1,10 @@
 {
   "host": "RAGNAROK",
   "user": "lothar",
-  "app": "0.70.0",
-  "pid": 19524,
-  "opened": 1798170602,
-  "refreshed": 1798170992,
-  "process_started": 1798053918,
+  "app": "0.72.1",
+  "pid": 68984,
+  "opened": 1798219725,
+  "refreshed": 1798234372,
+  "process_started": 1798219723,
   "process_exe": "solidcraft.exe"
 }
