@@ -8,9 +8,12 @@ compressor column, 1.01 V-band turbine column). [S] are scaled off its side view
 
 World frame: shaft = Z, compressor inlet faces +Z, compressor outlet faces +X,
 turbine inlet faces -Y, turbine outlet faces -Z. Z = 0 is the oil drain axis.
-Run: python build_g30_725.py  ->  writes g30_725.json
+Run: python build_g30_725.py            ->  writes g30_725.json
+     python build_g30_725.py --reverse  ->  writes g30_725_reverse.json: the reverse-rotation
+     turbo (compressor outlet -X, turbine inlet toward +X), with the 740902-0098 turbine housing
 """
 import json
+import sys
 from math import cos, sin, radians, sqrt, tan
 from pathlib import Path
 
@@ -247,5 +250,25 @@ looks = {"#c3c7cb": ["Compressor Housing", "Compressor Wheel"], "#4b4f55": ["Cen
 for c, bodies in looks.items():
     cmd("appearance.assign", bodies=bodies, color=c)
 
-Path(__file__).with_name("g30_725.json").write_text(json.dumps(S, indent=1))
+# ==== Reverse rotation: mirror everything that depends on it across the YZ plane ====
+def mirror_x(steps, keep):
+    """Negate X in the steps that build any body not in `keep` (sketches go with the solid they feed)."""
+    flip = lambda v: [-v[0], *v[1:]]
+    waiting = []                           # sketch planes not yet used by a solid
+    for s in steps:
+        c, q = s["command"], s["params"]
+        if c == "sketch.create": waiting.append(q)
+        if not c.startswith("solid."): continue
+        body = q.get("body_name") or q.get("target") or (q.get("targets") or [None])[0]
+        planes, waiting = waiting, []
+        if body is None or body in keep: continue
+        for k in planes:
+            if isinstance(k["plane"], dict): k["plane"] = {i: flip(v) for i, v in k["plane"].items()}
+        if c == "solid.revolve": q["axis"] = {i: flip(v) for i, v in q["axis"].items()}
+        if c == "solid.cylinder": q["base"] = [-q["base"][0] - (q["height"] if q["axis"] == "X" else 0), *q["base"][1:]]
+        if c == "solid.box": q["corner"] = [-q["corner"][0] - q["length"], *q["corner"][1:]]
+
+REVERSE = "--reverse" in sys.argv[1:]
+if REVERSE: mirror_x(S, ["Center Housing"] + S_FITTINGS)
+Path(__file__).with_name("g30_725_reverse.json" if REVERSE else "g30_725.json").write_text(json.dumps(S, indent=1))
 print(len(S), "steps")

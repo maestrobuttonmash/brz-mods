@@ -9,6 +9,7 @@ flange diagram and photos. It is not Garrett factory CAD.**
 | Turbine housing kit | 740902-0088: standard rotation, 1.01 A/R, V-band inlet, V-band outlet, external wastegate |
 | Turbine wheel | 60 mm inducer / 55 mm exducer |
 | Supercore (std rotation) | 934117-5001S |
+| Compressor housing | 0.70 A/R |
 
 ## Files
 - `g30_725.step`: the solid model for import into other CAD tools.
@@ -17,6 +18,20 @@ flange diagram and photos. It is not Garrett factory CAD.**
 - `build_g30_725.py` generates `g30_725.json`, the SolidCraft build script. To rebuild:
   `python build_g30_725.py && solidcraft-cli run g30_725.json --save g30_725.sc --out g30_725.step --out g30_725.stl`
 - `g30_725_iso.png`, `g30_725_side.png` (same view as Garrett's drawing) and `g30_725_section.png` are preview renders.
+
+## Reverse-rotation version
+`g30_725_reverse.step`, `.stl`, `.sc` and `_iso.png` are the reverse-rotation turbo: supercore
+934121-5001S with turbine housing kit 740902-0098 (1.01 A/R, V-band in and out, external wastegate).
+`python build_g30_725.py --reverse` writes `g30_725_reverse.json`; build it the same way.
+
+- The housings, wheels and V-band parts are an exact mirror image of the standard model: compressor
+  outlet −X, turbine inlet toward +X. The center housing and its fittings are not mirrored.
+- Garrett publishes no separate drawing for it, so the mirroring is an assumption. Bolt lobe and speed
+  sensor positions may differ on the real housing.
+- A reverse compressor housing does not work on the standard turbo. It needs the reverse supercore and
+  a reverse turbine housing.
+
+The sections below describe the standard version. For the reverse one, swap +X and −X.
 
 ## Axes
 The shaft runs along Z, and Z = 0 is the oil drain axis. The compressor inlet faces +Z,
