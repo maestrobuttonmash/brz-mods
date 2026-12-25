@@ -31,6 +31,34 @@ flange diagram and photos. It is not Garrett factory CAD.**
 - A reverse compressor housing does not work on the standard turbo. It needs the reverse supercore and
   a reverse turbine housing.
 
+## Internal-wastegate version
+`g30_725_iwg.step`, `.stl`, `.sc` and `_iso.png` are the complete turbo 934118-5002S: the same supercore
+(934117-5001S) with turbine housing 740902-0095 (1.01 A/R, V-band in and out, internal wastegate) and a
+0.5 bar actuator. `python build_g30_725.py --iwg` writes `g30_725_iwg.json`; build it the same way.
+
+| Feature | Value (mm) | Basis |
+|---|---|---|
+| E, turbine inlet face to top of turbine housing | 156.2 | Garrett drawing, "1.01 (VBAND) WG" column |
+| G, oil drain axis to turbine outlet face | **136.3** (35.8 longer) | Garrett drawing |
+| H, shaft axis to turbine inlet face | 70.0 | Garrett drawing |
+| Overall length (B + G) | 230.8 | Garrett drawing |
+| Compressor housing clocking | 90° counterclockwise from the drawing, seen from the compressor inlet: outlet straight up | chosen for the BRZ comparison, **not as shipped** |
+| Compressor outlet centre (X, Y, Z) | −58, 98, 48.5 | the standard model's outlet, turned |
+| Actuator axis (X, Y) | −130, 24; Ø50 can, Ø57 seam, Z −2 to 54 | photos and the clocking, roughly ±20 |
+| Wastegate shaft end (X, Y, Z) | −82, −27, −114 | photos, roughly ±10 |
+
+- As shipped, photos show the compressor housing turned only about 50° relative to the turbine inlet, with
+  the actuator bracket bolted to it. Turning it the extra 40° needs a **modified or custom actuator bracket**.
+  The bracket modelled here is only a concept: it reaches two other compressor bolts, and those bolt
+  positions are estimates.
+- The actuator stays where it lines up with the wastegate lever, as in the photos.
+- The photos are of the G30-660 / 0.83 A/R versions, which share the layout. The outside of the
+  outlet and wastegate boss is one blended surface shaped by eye to the photos. Inside, a flared cavity
+  follows that skin and joins the turbine and wastegate flows; the port has a rounded entry (about Ø21.6 at the
+  valve). The inside shape and port size are estimates, so do not use them for flow figures. The lever and rod
+  are simplified (the real rod has a bend). `g30_725_iwg_section.png` shows a cut through the valve.
+- Garrett lists no reverse-rotation internal-wastegate G30-725.
+
 The sections below describe the standard version. For the reverse one, swap +X and −X.
 
 ## Axes
@@ -78,6 +106,8 @@ The model shows the housings clocked as in Garrett's drawing. The turbine housin
 rotated on its V-band.
 
 Sources:
+- Internal-wastegate photos: https://www.amsperformance.com/?p=104516 and https://www.bar-tek.com/garrett-g30-exhaust-housing-1.01-a-r-740902-0095
+- Part number table (supercore + housing for 934118-5002S): https://turbosbytm.com/g30-725-ar-101-v-bandv-band-wastegated
 - G30 flange diagram: https://www.garrettmotion.com/wp-content/uploads/2019/08/GAM-Glange-Diagram-G30-660-G30-770-G30-900.pdf
 - G-Series II installer guide: https://www.garrettmotion.com/wp-content/uploads/2025/03/Garrett-G-Series-II-Product_Guide_For_Installers.pdf
 - Product page and photos: https://www.garrettmotion.com/racing-and-performance/performance-catalog/turbo/g-series-ii-g30-725-54mm
